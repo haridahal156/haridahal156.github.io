@@ -156,24 +156,6 @@ footer {
   gap: 0.25rem 1.5rem;
 }
 
-.support-text {
-  color: var(--muted);
-}
-
-.logos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem 3rem;
-  align-items: center;
-  margin-top: 1.25rem;
-}
-
-.logos img {
-  display: block;
-  width: auto;
-  height: 64px;
-}
-
 /* Tags: research interests, skills, teaching interests */
 
 .interest-container,
@@ -359,13 +341,5 @@ footer {
   .page-header h2,
   .summary h2 {
     font-size: 1.75rem;
-  }
-
-  .logos {
-    gap: 1.25rem 1.75rem;
-  }
-
-  .logos img {
-    height: 48px;
   }
 }
