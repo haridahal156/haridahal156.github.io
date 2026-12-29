@@ -1,0 +1,371 @@
+/* Shared styles for every page. */
+
+:root {
+  --navy: #003366;
+  --blue: #0066a1;
+  --text: #2f3640;
+  --muted: #5a6572;
+  --line: #dce6f0;
+  --tint: #eef5fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: var(--text);
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+h2,
+h3 {
+  color: var(--navy);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Navigation */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  padding: 3rem 1.25rem;
+  background-color: var(--navy);
+}
+
+nav h1 {
+  margin: 0 0 1.5rem;
+  padding: 0 0.75rem;
+  color: #ffffff;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  color: #c3dcf5;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+nav a.active {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+/* Page layout */
+
+main {
+  margin-left: 220px;
+  padding: 3rem;
+}
+
+.content-box {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.page-header h2,
+.summary h2 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.page-header p {
+  max-width: 720px;
+  color: var(--muted);
+}
+
+section {
+  margin-top: 2.5rem;
+}
+
+section > h2 {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Home */
+
+.profile {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.intro {
+  margin: 1rem 0;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.support-text {
+  color: var(--muted);
+}
+
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  align-items: center;
+  margin-top: 1.25rem;
+}
+
+.logos img {
+  display: block;
+  width: auto;
+  height: 64px;
+}
+
+/* Tags: research interests, skills, teaching interests */
+
+.interest-container,
+.skill-tags,
+.teaching-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.interest,
+.skill-tag,
+.interest-tag {
+  padding: 0.2rem 0.7rem;
+  background-color: var(--tint);
+  border-radius: 6px;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+/* Entries: papers, degrees, awards, courses, contact details */
+
+.publication,
+.education-item,
+.award-item,
+.course-card,
+.contact-card {
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.job h3,
+.education-item h3,
+.award-item h3,
+.course-card h3,
+.skill-card h3,
+.profile-card h3,
+.contact-content h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.dates,
+.term,
+.education-details,
+.award-year,
+.profile-card p {
+  color: var(--muted);
+}
+
+/* Research */
+
+.experience-list {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.experience-list li {
+  margin-bottom: 0.5rem;
+}
+
+.experience-list li::marker {
+  color: var(--blue);
+}
+
+/* Publications */
+
+.paper-title {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.35rem;
+}
+
+/* CV */
+
+.education-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.skill-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.award-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Contact */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.contact-details {
+  margin-top: 0;
+}
+
+.contact-card:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.contact-content a {
+  overflow-wrap: anywhere;
+}
+
+.profile-card img {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+}
+
+.contact-note {
+  margin-top: 2rem;
+}
+
+/* Tablets and phones: the sidebar becomes a bar at the top */
+
+@media (max-width: 800px) {
+  nav {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 1rem;
+  }
+
+  nav h1 {
+    margin-bottom: 0.4rem;
+    padding: 0 0.5rem;
+    font-size: 1.4rem;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    padding: 0.4rem 0.5rem;
+    font-size: 1rem;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile,
+  .contact-layout,
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .profile-photo,
+  .profile-card img {
+    max-width: 220px;
+  }
+
+  .page-header h2,
+  .summary h2 {
+    font-size: 1.75rem;
+  }
+
+  .logos {
+    gap: 1.25rem 1.75rem;
+  }
+
+  .logos img {
+    height: 48px;
+  }
+}
